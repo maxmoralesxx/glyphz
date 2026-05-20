@@ -1,0 +1,13 @@
+{
+  "name": "soft-heartbeat",
+  "loop": true,
+  "total_cycle_ms": 2300,
+  "steps": [
+    { "segments": [0, 0, 0, 0, 0], "duration_ms": 300 },
+    { "segments": [0, 1, 1, 1, 0], "duration_ms": 120 },
+    { "segments": [1, 1, 1, 1, 1], "duration_ms": 90 },
+    { "segments": [0, 1, 1, 1, 0], "duration_ms": 140 },
+    { "segments": [0, 0, 1, 0, 0], "duration_ms": 160 },
+    { "segments": [0, 0, 0, 0, 0], "duration_ms": 1490 }
+  ]
+}

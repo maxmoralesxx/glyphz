@@ -1,0 +1,17 @@
+{
+  "pack_name": "starter-pack",
+  "author": "your-name",
+  "version": "0.1.0",
+  "description": "Starter glyph pack with cinematic and character-based animations.",
+  "target_device": "Nothing Phone (confirm exact model/firmware)",
+  "created_utc": "2026-05-20T00:00:00Z",
+  "animations": [
+    "soft-heartbeat",
+    "pixel-sunrise-sunset",
+    "alien-story",
+    "soft-heartbeat-v2-cinematic",
+    "pixel-sunrise-sunset-v2-dramatic",
+    "alien-story-v2-cinematic",
+    "max-morales-scroll"
+  ]
+}

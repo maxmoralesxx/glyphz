@@ -1,0 +1,22 @@
+{
+  "name": "pixel-sunrise-sunset-v2-dramatic",
+  "loop": true,
+  "total_cycle_ms": 60000,
+  "calibration_status": "prototype-not-device-calibrated",
+  "timeline": {
+    "sunrise_ms": [0, 22000],
+    "daylight_ms": [22000, 36000],
+    "sunset_ms": [36000, 60000]
+  },
+  "steps": [
+    { "label": "pre-dawn", "segments": [0, 0, 0, 0, 1], "duration_ms": 4000 },
+    { "label": "first-light", "segments": [1, 0, 0, 0, 1], "duration_ms": 5000 },
+    { "label": "horizon-glow", "segments": [1, 1, 0, 0, 1], "duration_ms": 5000 },
+    { "label": "sun-break", "segments": [1, 1, 1, 0, 1], "duration_ms": 4000 },
+    { "label": "high-sun", "segments": [1, 1, 1, 1, 1], "duration_ms": 18000 },
+    { "label": "golden-hour", "segments": [1, 1, 1, 1, 0], "duration_ms": 6000 },
+    { "label": "sun-drop", "segments": [0, 1, 1, 1, 0], "duration_ms": 5000 },
+    { "label": "afterglow", "segments": [0, 0, 1, 1, 0], "duration_ms": 5000 },
+    { "label": "night", "segments": [0, 0, 0, 0, 0], "duration_ms": 8000 }
+  ]
+}

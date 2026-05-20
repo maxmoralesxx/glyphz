@@ -11,6 +11,7 @@ This repo includes your requested starter animations plus cinematic v2 variants:
 1. **Soft Heartbeat v2 (cinematic)**
 2. **Pixel Sunrise/Sunset v2 (dramatic)**
 3. **Alien Story v2 (cinematic)**
+4. **MAX MORALES text scroll**
 
 ## Important calibration note (face-down Glyph Toy use)
 These files are **prototype timing maps**, not hardware-calibrated exports yet. They are designed to be edited and then calibrated on your exact device/firmware.
@@ -29,6 +30,7 @@ packs/starter-pack/
   soft-heartbeat-v2-cinematic.json
   pixel-sunrise-sunset-v2-dramatic.json
   alien-story-v2-cinematic.json
+  max-morales-scroll.json
 ```
 
 ## Animation Format (intermediate)
@@ -41,6 +43,11 @@ packs/starter-pack/
   ]
 }
 ```
+
+
+## New text marquee animation
+- `max-morales-scroll.json` adds your name **" MAX MORALES "** as a looping 5x5 text-style marquee.
+- Frame strings use `|` as row separators and binary pixels (`1` lit, `0` off).
 
 ## Quick calibration checklist
 1. Import one animation into Glyph Toy.
